@@ -79,9 +79,9 @@ export const services: Service[] = [
     slug: 'ai-voice-agents',
     icon: 'phone',
     title: 'AI Voice Agents',
-    metaTitle: "AI Receptionist UK | AI Call Answering from £199 a Month | Amica",
+    metaTitle: "AI Receptionist UK | AI Call Answering from £199/mo | Amica",
     metaDescription:
-      "AI receptionist service for UK businesses: answers calls when your team is busy or closed, captures details, books call-backs and hands over to a person. From £199 a month plus usage.",
+      "AI receptionist for UK businesses: answers calls when your team is busy or closed, captures details, books call-backs and hands over to a person. From £199/mo.",
     h1: "AI Receptionist Service for UK Businesses",
     serviceType: "AI receptionist",
     answer:
