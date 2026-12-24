@@ -418,6 +418,18 @@ export const localPages = [
     summary: 'Small business websites from £199 one-off, built to be found on Google.',
   },
   {
+    slug: 'web-design-wigan',
+    icon: 'store',
+    title: 'Web Design Wigan',
+    summary: 'Small business websites for Wigan from £199 one-off, ready for Google.',
+  },
+  {
+    slug: 'web-design-bolton',
+    icon: 'store',
+    title: 'Web Design Bolton',
+    summary: 'Small business websites for Bolton from £199 one-off, ready for Google.',
+  },
+  {
     slug: 'affordable-website-design-uk',
     icon: 'store',
     title: 'Affordable Website Design UK',
