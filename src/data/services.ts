@@ -430,6 +430,18 @@ export const localPages = [
     summary: 'Small business websites for Bolton from £199 one-off, ready for Google.',
   },
   {
+    slug: 'web-design-liverpool',
+    icon: 'store',
+    title: 'Web Design Liverpool',
+    summary: 'Small business websites for Liverpool from £199 one-off, ready for Google.',
+  },
+  {
+    slug: 'web-design-warrington',
+    icon: 'store',
+    title: 'Web Design Warrington',
+    summary: 'Small business websites for Warrington from £199 one-off, ready for Google.',
+  },
+  {
     slug: 'affordable-website-design-uk',
     icon: 'store',
     title: 'Affordable Website Design UK',
